@@ -1,0 +1,39 @@
+# BrowserStack Configuration for iOS Testing
+# Based on original BrowserStack testng-appium-app-browserstack example
+
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+# Framework configuration
+framework: testng
+
+# Build and project information
+buildName: iOS TestNG Appium Build
+projectName: iOS Mobile Automation
+
+# Platforms configuration
+platforms:
+  - os: ios
+    osVersion: "16"
+    deviceName: iPhone 14
+    browserName: 
+    app: bs://sample.app
+
+# Test configuration
+parallelsPerPlatform: 1
+maxParallel: 1
+
+# BrowserStack specific settings
+debug: true
+video: true
+networkLogs: true
+consoleLogs: errors
+local: false
+localIdentifier: 
+
+# Appium capabilities
+appiumVersion: 2.0.1
+
+# Test settings
+testObservability: true
+source: testng-appium-app-browserstack:sample-master:v1.0

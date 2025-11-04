@@ -1,0 +1,60 @@
+plugins {
+    id 'java'
+}
+
+group 'com.browserstack'
+version '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // TestNG
+    testImplementation 'org.testng:testng:7.8.0'
+    
+    // Selenium WebDriver
+    testImplementation 'org.seleniumhq.selenium:selenium-java:4.15.0'
+    
+    // Appium Java Client
+    testImplementation 'io.appium:java-client:8.6.0'
+    
+    // Commons IO
+    testImplementation 'commons-io:commons-io:2.11.0'
+    
+    // JSON Simple
+    testImplementation 'com.googlecode.json-simple:json-simple:1.1.1'
+    
+    // BrowserStack Java SDK
+    testImplementation 'com.browserstack:browserstack-java-sdk:+'
+}
+
+test {
+    useTestNG() {
+        suites 'src/test/resources/com/browserstack/sample-test.testng.xml'
+    }
+    
+    testLogging {
+        events "passed", "skipped", "failed"
+        exceptionFormat "full"
+    }
+}
+
+// Task for running sample tests
+task sampleTest(type: Test) {
+    useTestNG() {
+        suites 'src/test/resources/com/browserstack/sample-test.testng.xml'
+    }
+}
+
+// Task for running local tests
+task sampleLocalTest(type: Test) {
+    useTestNG() {
+        suites 'src/test/resources/com/browserstack/sample-local-test.testng.xml'
+    }
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_11
+    targetCompatibility = JavaVersion.VERSION_11
+}

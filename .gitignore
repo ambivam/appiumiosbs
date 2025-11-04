@@ -1,0 +1,160 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test outputs
+test-output/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+logs/
+*.log
+
+# BrowserStack
+browserstack-local
+BrowserStackLocal*
+
+# App files (add your specific app files here)
+# *.ipa  # Commented out - we need BStackSampleApp.ipa for testing
+*.app
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node.js (for Appium)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Appium
+appium.log
+appium-*.log
+
+# TestNG
+test-output/
+testng-results.xml
+
+# Surefire reports
+**/surefire-reports/
+**/failsafe-reports/
+
+# Extent Reports
+extent-reports/
+ExtentReports/
+
+# Mobile automation specific
+*.dumpstream
+*.dump
+session-*
+
+# PowerShell execution policy files
+*.ps1.bak
+
+# Credentials (security)
+**/browserstack.properties.bak
+**/config.properties.bak
+credentials.txt
+secrets.txt
+
+# IDE specific
+*.swp
+*.swo
+*~
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# Allure results
+allure-results/
+allure-report/

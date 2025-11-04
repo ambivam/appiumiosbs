@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="BrowserStack iOS Test Suite" parallel="false" verbose="1">
+    
+    <!-- BrowserStack iOS Tests -->
+    <test name="BrowserStack iOS Tests" preserve-order="true">
+        <classes>
+            <class name="com.browserstack.BrowserStackFirstTest">
+                <methods>
+                    <include name="testBasicIOSInteractionOnBrowserStack"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+</suite>
